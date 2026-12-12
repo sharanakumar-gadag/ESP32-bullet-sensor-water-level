@@ -15,6 +15,12 @@ A water tank level monitor built around an **ESP32 DevKit V1**. Four bullet-type
 
 ![Breadboard prototype](image/breadboard-prototype.jpg)
 
+## PCB layout
+
+Custom PCB layout designed in KiCad: ESP32 DevKit V1, LoRa module, HW-688 buck converter, pull-down resistors and sensor connectors.
+
+![PCB layout](image/pcb-layout.png)
+
 ## How it works
 
 - 5 bullet sensors are used: **4 level sensors** and **1 ground sensor**.
